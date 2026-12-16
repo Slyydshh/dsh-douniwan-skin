@@ -1,0 +1,3 @@
+- insert:
+    - id: douniwan-skin
+      name: '@local/dsh-client-douniwan-skin'
